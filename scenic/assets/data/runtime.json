@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Laptop",
+    "color": "#77b9f5",
+    "rates": {
+      "tracking": 9.999,
+      "segmentation": 2.486,
+      "mask_projection": 9.998,
+      "node": 9.998,
+      "visual_odometry": 9.998,
+      "bundle_adjustment": 1.221,
+      "scene_graph": 8.9
+    },
+    "source": "Labels in scenic/video/bar_chart_1080p_dark.mp4"
+  },
+  {
+    "name": "Thor",
+    "color": "#eaa16d",
+    "rates": {
+      "tracking": 9.988,
+      "segmentation": 2.709,
+      "mask_projection": 9.986,
+      "node": 9.983,
+      "visual_odometry": 9.926,
+      "bundle_adjustment": 1.135,
+      "scene_graph": 8.626
+    },
+    "source": "scenic/run-rates/thor.json"
+  },
+  {
+    "name": "AGX",
+    "color": "#71cfad",
+    "rates": {
+      "tracking": 9.084,
+      "segmentation": 1.591,
+      "mask_projection": 9.079,
+      "node": 9.074,
+      "visual_odometry": 8.976,
+      "bundle_adjustment": 1.144,
+      "scene_graph": 6.864
+    },
+    "source": "scenic/run-rates/agx.json"
+  },
+  {
+    "name": "NX",
+    "color": "#d9c67b",
+    "rates": {
+      "tracking": 9.007,
+      "segmentation": 0.653,
+      "mask_projection": 9.009,
+      "node": 9.009,
+      "visual_odometry": 8.902,
+      "bundle_adjustment": 1.133,
+      "scene_graph": 6.858
+    },
+    "source": "scenic/run-rates/orin.json"
+  }
+]
