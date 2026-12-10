@@ -33,3 +33,5 @@ nav .resource-button{width:100%;min-width:190px;height:44px;padding:9px 12px;fon
 /* Lab credit and scene caption at opposite corners of the hero. */
 .hero-bottom{display:grid;grid-template-columns:1fr auto 1fr;align-items:end}.grasp-logo{display:block;width:145px;max-width:100%;height:auto}.hero-scene-caption{text-align:right;justify-self:end}.hero-bottom .hero-scene-caption .eyebrow{margin:0}.hero-bottom .scroll-cue{justify-self:center}
 @media(max-width:600px){.hero-bottom{grid-template-columns:1fr 1fr;gap:12px}.grasp-logo{width:110px}.hero-bottom .hero-scene-caption{width:auto;grid-column:2;grid-row:1}.hero-bottom .scroll-cue{grid-column:1/-1;grid-row:2}.hero-bottom .scroll-line{height:24px}}
+
+.paper-authors a{color:inherit;text-decoration:none}.paper-authors a:hover,.paper-authors a:focus-visible{color:var(--green);text-decoration:underline;text-underline-offset:3px}
