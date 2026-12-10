@@ -26,3 +26,10 @@ nav{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 nav .resource-button{width:100%;min-width:190px;height:44px;padding:9px 12px;font-size:.8rem;gap:10px}
 @media(max-width:1100px){nav{grid-template-columns:repeat(2,1fr);max-width:none}nav .resource-button{min-width:0;width:190px}}
 @media(max-width:600px){header{flex-direction:column;gap:18px}nav{width:100%;max-width:none;gap:8px}nav .resource-button{width:100%;height:42px;font-size:.7rem;padding:7px;gap:6px}.hero-actions .resource-button{padding:13px 14px;font-size:.75rem;gap:8px}.hero-copy{right:7%}}
+
+.paper-authors{max-width:780px;margin:20px 0 0;font-size:clamp(13px,1.1vw,16px);line-height:1.8;color:var(--ink)}.paper-authors span{white-space:nowrap}.hero-copy:has(.paper-authors) .hero-actions{margin-top:24px}
+@media(max-width:600px){.paper-authors{font-size:12px;line-height:1.7;margin-top:16px}.hero-copy:has(.paper-authors){top:25%}.hero-copy:has(.paper-authors) .hero-actions{margin-top:18px}}
+
+/* Lab credit and scene caption at opposite corners of the hero. */
+.hero-bottom{display:grid;grid-template-columns:1fr auto 1fr;align-items:end}.grasp-logo{display:block;width:145px;max-width:100%;height:auto}.hero-scene-caption{text-align:right;justify-self:end}.hero-bottom .hero-scene-caption .eyebrow{margin:0}.hero-bottom .scroll-cue{justify-self:center}
+@media(max-width:600px){.hero-bottom{grid-template-columns:1fr 1fr;gap:12px}.grasp-logo{width:110px}.hero-bottom .hero-scene-caption{width:auto;grid-column:2;grid-row:1}.hero-bottom .scroll-cue{grid-column:1/-1;grid-row:2}.hero-bottom .scroll-line{height:24px}}

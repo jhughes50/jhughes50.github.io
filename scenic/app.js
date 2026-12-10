@@ -130,10 +130,7 @@ class Viewer {
 }
 function status(message,interactive=false){$(interactive?'#scene-status':'#hero-status').textContent=message;}
 let hero,explorer,current='officepark',request=0,paused=reduced.matches,angle=.3,flight=0;
-const motion=$('#motion');
-function syncMotion(){motion.textContent=paused?'Resume motion':'Pause motion';motion.setAttribute('aria-pressed',String(paused));}
-syncMotion();motion.addEventListener('click',()=>{paused=!paused;syncMotion();});
-reduced.addEventListener('change',()=>{paused=reduced.matches;syncMotion();});
+reduced.addEventListener('change',()=>{paused=reduced.matches;});
 try{hero=new Viewer($('#hero-view'));}catch(e){status('Static preview · WebGL is unavailable');console.warn(e);}
 async function changeScene(name){
   const id=++request;status(`Loading ${names[name]}…`,true);
